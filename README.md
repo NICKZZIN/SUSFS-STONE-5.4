@@ -1,6 +1,6 @@
 ## Introduction ##
 - An addon root hiding kernel patches and userspace module for KernelSU.
-
+ 
 - The userspace tool `ksu_susfs`, as well as the ksu module, require a susfs patched kernel to work.
 
 # Warning #
